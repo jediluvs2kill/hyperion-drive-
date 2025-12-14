@@ -1,0 +1,7 @@
+{
+  "name": "Hyperion Drive",
+  "description": "A visually stunning, AI-powered speedometer and driving companion featuring real-time GPS tracking and a Gemini-integrated co-pilot for location-aware assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
